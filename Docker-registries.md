@@ -1,7 +1,7 @@
 ##Run registry (Distribution)
-`mkdir /var/lib/registry`
-`Add flag --privileged if root`
-`docker run -d -p 5000:5000 --restart=always --name registry --privileged  -v `pwd`/data:/var/lib/registry   registry:2`
+`mkdir /var/lib/registry
+Add flag --privileged if root
+docker run -d -p 5000:5000 --restart=always --name registry --privileged  -v pwd/data:/var/lib/registry   registry:2`
 
 ## Docker insecure registry
 <br>
