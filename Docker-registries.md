@@ -1,14 +1,15 @@
 ##Run registry (Distribution)
-> `mkdir /var/lib/registry
-> Add flag --privileged if root
-> docker run -d -p 5000:5000 --restart=always --name registry --privileged  -v pwd/data:/var/lib/registry   registry:2`
+<pre><code>mkdir /var/lib/registry
+Add flag --privileged if root
+docker run -d -p 5000:5000 --restart=always --name registry --privileged  -v pwd/data:/var/lib/registry   registry:2
+</code></pre>
 
 ## Docker insecure registry
-<br>
-<br>Ubuntu:
-<br>vi /etc/default/docker
-<br>DOCKER_OPTS="--insecure-registry ip:5000"
-<br>
-<br>Centos:
-<br>vi /etc/sysconfig/docker
-<br>INSECURE_REGISTRY='--insecure-registry ip:18443'
+Ubuntu:
+<pre><code>vi /etc/default/docker
+DOCKER_OPTS="--insecure-registry ip:5000"
+</code></pre>
+Centos:
+<pre><code>vi /etc/sysconfig/docker
+INSECURE_REGISTRY='--insecure-registry ip:18443'
+</code></pre>
