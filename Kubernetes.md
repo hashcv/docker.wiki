@@ -1,4 +1,5 @@
 ## Ports
+<pre>
 <code>
 8080 - kubernetes
 8081 - nexus3
@@ -7,4 +8,4 @@
 7001 - etcd
 4001 - etcd
 2379 - etcd
-</code>
+</code></pre>
