@@ -1,3 +1,7 @@
+openssl req  -nodes -new -x509  -keyout server.key -out server.cert -subj "/C=UA/L=Kyiv/ST=Kyiv/O=ExampleOrganization/OU=ExampleOrganizationDepartment/CN=ExampleOrganizationClient/emailAddress=info@example.com"
+
+
+
 ##Generating 
 <pre><code>
 export NSS_HASH_ALG_SUPPORT=+MD5
