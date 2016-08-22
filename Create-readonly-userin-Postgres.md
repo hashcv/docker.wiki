@@ -1,0 +1,18 @@
+CREATE USER readonly123  WITH ENCRYPTED PASSWORD 'passwd';
+GRANT USAGE ON SCHEMA public to readonly123;
+ALTER DEFAULT PRIVILEGES IN SCHEMA public GRANT SELECT ON TABLES TO readonly123;
+
+-- repeat code below for each database:
+
+GRANT CONNECT ON DATABASE "test1" to readonly123;
+\c "test1"
+GRANT USAGE ON SCHEMA public to readonly123; 
+GRANT SELECT ON ALL SEQUENCES IN SCHEMA public TO readonly123;
+GRANT SELECT ON ALL TABLES IN SCHEMA public TO readonly123;
+
+GRANT CONNECT ON DATABASE "test2" to readonly123;
+\c "test2"
+GRANT USAGE ON SCHEMA public to readonly123; 
+GRANT SELECT ON ALL SEQUENCES IN SCHEMA public TO readonly123;
+GRANT SELECT ON ALL TABLES IN SCHEMA public TO readonly123;
+
