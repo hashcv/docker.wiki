@@ -1,3 +1,5 @@
+<pre>
+###New user
 adduser centos
 usermod -aG wheel centos
 mkdir /home/centos/.ssh/
