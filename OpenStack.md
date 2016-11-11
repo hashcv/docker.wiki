@@ -9,3 +9,14 @@ nova aggregate-add-host 3 igov2.local
 
 openstack availability zone list
 nova availability-zone-list
+
+
+### Cinder volume types
+cinder type-create ssd
+cinder type-key ssd set volume_backend_name=lvm-ssd
+
+cinder type-create raid10
+cinder type-key raid10 set volume_backend_name=lvm-raid10
+
+cinder type-create raid10cached
+cinder type-key raid10cached set volume_backend_name=lvm-raid10cached
